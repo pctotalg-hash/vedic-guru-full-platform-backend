@@ -23,7 +23,7 @@ const app = express();
 
 // CORS — allow frontend origins
 app.use(cors({
-    origin: ['http://localhost:3000', 'http://localhost:8000', 'http://127.0.0.1:3000', 'http://localhost:5500'],
+    origin: ['https://vedic-guru-full-platform-frontend.vercel.app'],
     credentials: true
 }));
 

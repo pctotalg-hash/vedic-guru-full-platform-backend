@@ -17,7 +17,7 @@ router.get(
 router.get(
     '/google/callback',
     passport.authenticate('google', {
-        failureRedirect: 'http://localhost:3000?auth=failed',
+        failureRedirect: 'https://vedic-guru-full-platform-frontend.vercel.app?auth=failed',
         session: false
     }),
     (req, res) => {
@@ -37,7 +37,7 @@ router.get(
         // Redirect to frontend with token + user as query params
         const userEncoded = encodeURIComponent(JSON.stringify(user));
         res.redirect(
-            `http://localhost:3000?token=${token}&user=${userEncoded}`
+            `https://vedic-guru-full-platform-frontend.vercel.app?token=${token}&user=${userEncoded}`
         );
     }
 );
